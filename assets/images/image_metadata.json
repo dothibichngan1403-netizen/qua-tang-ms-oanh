@@ -1,0 +1,123 @@
+[
+  {
+    "filename": "avatar.jpg",
+    "orig_w": 1913,
+    "orig_h": 1907,
+    "final_w": 1913,
+    "final_h": 1907,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "square",
+    "bytes": 705919
+  },
+  {
+    "filename": "cover.jpg",
+    "orig_w": 2048,
+    "orig_h": 1536,
+    "final_w": 2048,
+    "final_h": 1536,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "landscape",
+    "bytes": 594789
+  },
+  {
+    "filename": "moment-01.jpg",
+    "orig_w": 1153,
+    "orig_h": 2048,
+    "final_w": 1153,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 454569
+  },
+  {
+    "filename": "moment-02.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 837365
+  },
+  {
+    "filename": "moment-03.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 685248
+  },
+  {
+    "filename": "moment-04.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 626458
+  },
+  {
+    "filename": "moment-05.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 659138
+  },
+  {
+    "filename": "moment-06.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 705880
+  },
+  {
+    "filename": "moment-07.jpg",
+    "orig_w": 960,
+    "orig_h": 1280,
+    "final_w": 1920,
+    "final_h": 2560,
+    "upscaled_2x": true,
+    "below_hd": true,
+    "orientation": "portrait",
+    "bytes": 786214
+  },
+  {
+    "filename": "moment-08.jpg",
+    "orig_w": 960,
+    "orig_h": 1280,
+    "final_w": 1920,
+    "final_h": 2560,
+    "upscaled_2x": true,
+    "below_hd": true,
+    "orientation": "portrait",
+    "bytes": 778732
+  },
+  {
+    "filename": "moment-09.jpg",
+    "orig_w": 1536,
+    "orig_h": 2048,
+    "final_w": 1536,
+    "final_h": 2048,
+    "upscaled_2x": false,
+    "below_hd": false,
+    "orientation": "portrait",
+    "bytes": 607077
+  }
+]

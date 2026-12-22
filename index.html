@@ -1,0 +1,2000 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món quà gửi tặng đến Ms Oanh - Chúc Em thành công</title>
+  <meta name="description" content="Món quà tri ân 4D chuẩn 6 Trang Lộc Đại Cát gửi tặng Ms Oanh (Oanh Nguyen) từ Ngân Đỗ — 0902.65.2225." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C89B3C'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23FFFBF4'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream-bg: #FFFBF4;
+      --cream-soft: #FAF1E2;
+      --cream-card: #FFFDF8;
+      --cream-mat: #F7EFE1;
+      --gold: #C89B3C;
+      --gold-light: #E6C26F;
+      --gold-deep: #9C7220;
+      --gold-glow: rgba(200, 155, 60, 0.28);
+      --rose: #C98A7E;
+      --rose-deep: #A9695D;
+      --rose-soft: #F5E1DB;
+      --brown: #3A2720;
+      --brown-mid: #5D4439;
+      --brown-soft: #7A6054;
+      --border-gold: rgba(200, 155, 60, 0.38);
+      --shadow-warm: 0 18px 48px rgba(58, 39, 32, 0.10);
+      --shadow-card: 0 10px 30px rgba(58, 39, 32, 0.08);
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --radius-sm: 14px;
+      --font-scale: 1;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-size: calc(19px * var(--font-scale));
+      line-height: 1.75;
+      color: var(--brown);
+      background:
+        radial-gradient(circle at 10% 8%, rgba(230, 194, 111, 0.18), transparent 38%),
+        radial-gradient(circle at 90% 18%, rgba(201, 138, 126, 0.16), transparent 42%),
+        radial-gradient(circle at 50% 88%, rgba(230, 194, 111, 0.14), transparent 46%),
+        var(--cream-bg);
+      overflow-x: clip;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.overlay-open {
+      overflow: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Background 4D Gold Dust Canvas */
+    #goldDust {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.72;
+    }
+
+    /* Fixed Compact Utility Toolbar */
+    .utility-bar {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 500;
+      width: min(calc(100% - 20px), 1080px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 251, 244, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 8px 28px rgba(58, 39, 32, 0.10);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--gold-deep);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-deep));
+      box-shadow: 0 0 10px rgba(200, 155, 60, 0.55);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .tool-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--cream-soft);
+      border: 1px solid rgba(200, 155, 60, 0.25);
+    }
+
+    .tool-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--brown);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      min-width: 34px;
+      height: 32px;
+      padding: 0 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .tool-btn:hover {
+      background: rgba(200, 155, 60, 0.18);
+    }
+
+    .tool-btn:active {
+      transform: scale(0.95);
+    }
+
+    .font-scale-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brown-mid);
+      min-width: 40px;
+      text-align: center;
+    }
+
+    .music-btn {
+      background: linear-gradient(135deg, #FBF2DE, #F4E0D8);
+      border: 1px solid var(--border-gold);
+      padding: 0 12px;
+      height: 36px;
+      color: var(--brown);
+    }
+
+    .music-btn.is-playing {
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: #FFFBF4;
+      border-color: var(--gold-deep);
+      box-shadow: 0 4px 14px rgba(156, 114, 32, 0.35);
+    }
+
+    .music-eq {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .music-eq span {
+      display: block;
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: height 0.2s ease;
+    }
+
+    .music-btn.is-playing .music-eq span:nth-child(1) { animation: eq 0.9s infinite ease-in-out; }
+    .music-btn.is-playing .music-eq span:nth-child(2) { animation: eq 0.9s infinite ease-in-out 0.2s; }
+    .music-btn.is-playing .music-eq span:nth-child(3) { animation: eq 0.9s infinite ease-in-out 0.4s; }
+
+    @keyframes eq {
+      0%, 100% { height: 4px; }
+      50% { height: 12px; }
+    }
+
+    /* Welcome Overlay */
+    .welcome-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(230, 194, 111, 0.32), transparent 46%),
+        radial-gradient(circle at 80% 85%, rgba(201, 138, 126, 0.28), transparent 48%),
+        linear-gradient(155deg, #FFFBF4 0%, #FAF0DE 52%, #F6E5DE 100%);
+      transition: opacity 0.85s ease, visibility 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .welcome-overlay.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: scale(1.04);
+    }
+
+    .welcome-card {
+      position: relative;
+      width: min(100%, 640px);
+      padding: 40px 30px 36px;
+      border-radius: 32px;
+      background: rgba(255, 253, 248, 0.94);
+      border: 1.5px solid var(--gold);
+      box-shadow:
+        0 28px 80px rgba(58, 39, 32, 0.16),
+        inset 0 0 0 8px rgba(250, 241, 226, 0.75),
+        inset 0 0 0 9px rgba(200, 155, 60, 0.35);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .welcome-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: var(--rose-soft);
+      color: var(--brown);
+      font-size: 0.78em;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border: 1px solid rgba(201, 138, 126, 0.45);
+      margin-bottom: 18px;
+    }
+
+    .welcome-portrait-wrap {
+      position: relative;
+      width: 164px;
+      height: 164px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--rose));
+      box-shadow: 0 12px 34px rgba(200, 155, 60, 0.36);
+      animation: haloPulse 3.6s ease-in-out infinite;
+    }
+
+    .welcome-portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--cream-card);
+    }
+
+    @keyframes haloPulse {
+      0%, 100% { box-shadow: 0 12px 34px rgba(200, 155, 60, 0.32), 0 0 0 0 rgba(230, 194, 111, 0.36); }
+      50% { box-shadow: 0 16px 42px rgba(200, 155, 60, 0.48), 0 0 0 12px rgba(230, 194, 111, 0); }
+    }
+
+    .welcome-portrait {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 34% 26%;
+      transform: scale(1.65);
+      transform-origin: 34% 28%;
+    }
+
+    .welcome-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 4.2vw, 2.2rem);
+      line-height: 1.32;
+      color: var(--brown);
+      margin: 0 0 12px;
+      font-weight: 700;
+    }
+
+    .welcome-sub {
+      margin: 0 auto 26px;
+      max-width: 460px;
+      font-size: 0.92em;
+      color: var(--brown-mid);
+    }
+
+    .btn-open-gift {
+      appearance: none;
+      border: none;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 34px;
+      border-radius: 999px;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 1.02em;
+      font-weight: 700;
+      color: #FFFBF4;
+      background: linear-gradient(135deg, #D5A848 0%, #B38126 55%, #C98A7E 100%);
+      background-size: 180% 180%;
+      box-shadow: 0 14px 32px rgba(156, 114, 32, 0.38);
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      overflow: hidden;
+    }
+
+    .btn-open-gift::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,0.42) 50%, transparent 75%);
+      transform: translateX(-120%);
+      animation: shimmer 3.2s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { transform: translateX(-120%); }
+      55%, 100% { transform: translateX(120%); }
+    }
+
+    .btn-open-gift:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(156, 114, 32, 0.45);
+    }
+
+    .welcome-note {
+      margin: 18px 0 0;
+      font-size: 0.78em;
+      color: var(--brown-soft);
+    }
+
+    /* Main Light Burst transition */
+    .light-burst {
+      position: fixed;
+      inset: 0;
+      z-index: 880;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle at center, rgba(255, 248, 224, 0.96), rgba(230, 194, 111, 0.45) 45%, transparent 72%);
+      transition: opacity 0.9s ease;
+    }
+
+    .light-burst.is-active {
+      opacity: 1;
+    }
+
+    /* Main Container */
+    .page-shell {
+      position: relative;
+      z-index: 2;
+      width: min(calc(100% - 28px), 1080px);
+      margin: 0 auto;
+      padding: 84px 0 60px;
+    }
+
+    /* 6 Trang Loc Pill Navigation */
+    .loc-nav-wrap {
+      margin: 0 auto 24px;
+      padding: 8px;
+      border-radius: 999px;
+      background: rgba(255, 253, 248, 0.88);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 6px 20px rgba(58, 39, 32, 0.06);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .loc-nav-wrap::-webkit-scrollbar {
+      display: none;
+    }
+
+    .loc-pill {
+      flex: 1 0 auto;
+      text-decoration: none;
+      text-align: center;
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 0.80em;
+      font-weight: 600;
+      color: var(--brown-mid);
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .loc-pill:hover,
+    .loc-pill.is-active {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--brown);
+      box-shadow: 0 4px 12px rgba(200, 155, 60, 0.26);
+    }
+
+    /* Each Trang Loc Section */
+    .loc-section {
+      position: relative;
+      margin-bottom: 38px;
+      padding: 36px 34px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(180deg, rgba(255, 253, 248, 0.96), rgba(250, 241, 226, 0.88));
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-warm);
+      scroll-margin-top: 84px;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .loc-section.reveal-pending {
+      opacity: 0;
+      transform: translateY(22px);
+    }
+
+    .loc-section::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border-radius: calc(var(--radius-lg) - 8px);
+      border: 1px solid rgba(200, 155, 60, 0.16);
+      pointer-events: none;
+    }
+
+    .loc-header {
+      position: relative;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .loc-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(245, 225, 219, 0.85), rgba(250, 241, 226, 0.95));
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      color: var(--gold-deep);
+      font-size: 0.78em;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .loc-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 3.2vw, 2.25rem);
+      line-height: 1.28;
+      color: var(--brown);
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+
+    .loc-subtitle {
+      margin: 0 auto;
+      max-width: 680px;
+      color: var(--brown-mid);
+      font-size: 0.96em;
+    }
+
+    .gold-divider {
+      width: 96px;
+      height: 3px;
+      margin: 16px auto 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, var(--gold), var(--rose), var(--gold), transparent);
+    }
+
+    /* TRANG LOC 1: Hero & Portrait */
+    .loc-hero {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .loc-hero::before {
+      display: none;
+    }
+
+    .hero-cover-banner {
+      position: relative;
+      height: 470px;
+      overflow: hidden;
+      background: var(--cream-soft);
+    }
+
+    .hero-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 38%;
+      filter: brightness(0.97) saturate(1.03);
+      transition: transform 6s ease;
+    }
+
+    .loc-hero:hover .hero-cover-img {
+      transform: scale(1.03);
+    }
+
+    .hero-cover-banner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(58, 39, 32, 0.04) 0%, rgba(255, 251, 244, 0.02) 72%, rgba(255, 253, 248, 0.92) 100%);
+    }
+
+    .hero-body {
+      position: relative;
+      padding: 26px 34px 40px;
+      text-align: center;
+      margin-top: 0;
+      z-index: 2;
+    }
+
+    .hero-arch-frame {
+      width: 210px;
+      height: 210px;
+      margin: -14px auto 20px;
+      padding: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F3DA99, #C89B3C, #C98A7E, #E6C26F);
+      box-shadow: 0 18px 42px rgba(58, 39, 32, 0.20);
+      transition: transform 0.35s ease;
+    }
+
+    .hero-avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #FFFDF8;
+    }
+
+    .hero-avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 34% 26%;
+      transform: scale(1.65);
+      transform-origin: 34% 28%;
+    }
+
+    .hero-name-tag {
+      display: inline-block;
+      margin: 6px 0 14px;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: var(--rose-soft);
+      color: var(--brown);
+      font-size: 0.85em;
+      font-weight: 600;
+    }
+
+    .hero-main-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      line-height: 1.26;
+      margin: 0 auto 16px;
+      max-width: 780px;
+      color: var(--brown);
+      font-weight: 700;
+    }
+
+    .hero-greeting {
+      margin: 0 auto 24px;
+      max-width: 720px;
+      color: var(--brown-mid);
+      font-size: 1.02em;
+    }
+
+    .hero-quote-box {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 20px 26px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #FFFBF2, #F8ECE5);
+      border: 1px solid var(--border-gold);
+      position: relative;
+    }
+
+    .hero-quote-text {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1.12em;
+      line-height: 1.55;
+      margin: 0 0 8px;
+      color: var(--brown);
+    }
+
+    .hero-quote-src {
+      font-size: 0.78em;
+      color: var(--gold-deep);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    /* TRANG LOC 2: Verified Facts Grid */
+    .facts-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .fact-card {
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: var(--cream-card);
+      border: 1px solid rgba(200, 155, 60, 0.28);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .fact-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(58, 39, 32, 0.12);
+    }
+
+    .fact-card.span-2 {
+      grid-column: span 2;
+    }
+
+    .fact-icon {
+      flex-shrink: 0;
+      width: 50px;
+      height: 50px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #FBF0D9, #F5E1DB);
+      border: 1px solid rgba(200, 155, 60, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .fact-label {
+      font-size: 0.78em;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gold-deep);
+      margin: 0 0 4px;
+    }
+
+    .fact-value {
+      font-weight: 700;
+      color: var(--brown);
+      margin: 0 0 4px;
+      font-size: 1.02em;
+      line-height: 1.45;
+    }
+
+    .fact-note {
+      margin: 0;
+      color: var(--brown-soft);
+      font-size: 0.88em;
+      line-height: 1.6;
+    }
+
+    /* TRANG LOC 3: Passions & Positive Energy */
+    .energy-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .energy-card {
+      padding: 24px 22px;
+      border-radius: var(--radius-md);
+      background: var(--cream-card);
+      border: 1px solid rgba(201, 138, 126, 0.34);
+      box-shadow: var(--shadow-card);
+      text-align: center;
+      transition: transform 0.28s ease;
+    }
+
+    .energy-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .energy-emoji {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .energy-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.22em;
+      color: var(--brown);
+      margin: 0 0 10px;
+    }
+
+    .energy-desc {
+      margin: 0;
+      font-size: 0.90em;
+      color: var(--brown-mid);
+      line-height: 1.68;
+    }
+
+    .posts-showcase {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .post-quote-card {
+      padding: 20px 22px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #FFFDF8, #F9EEE5);
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 6px 18px rgba(58, 39, 32, 0.06);
+    }
+
+    .post-quote-card p {
+      margin: 0 0 8px;
+      font-style: italic;
+      color: var(--brown);
+      font-size: 0.94em;
+    }
+
+    .post-quote-meta {
+      font-size: 0.78em;
+      color: var(--brown-soft);
+      font-weight: 600;
+    }
+
+    /* TRANG LOC 4: Smart Gallery (HD+ vs Artisan Matted Frame for below_hd) */
+    .gallery-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .memory-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-md);
+      background: var(--cream-card);
+      border: 1px solid rgba(200, 155, 60, 0.30);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(58, 39, 32, 0.14);
+    }
+
+    .memory-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: var(--cream-soft);
+    }
+
+    .memory-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.5s ease;
+    }
+
+    .memory-card:hover .memory-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    /* Artisan Matted Frame for photos with original width < 1000px (below_hd) */
+    .memory-card.is-artisan {
+      background: linear-gradient(180deg, #FBF5EA, #F4E9D6);
+      justify-content: flex-start;
+    }
+
+    .artisan-stage {
+      padding: 20px 18px;
+      background: radial-gradient(circle at center, #FFFDF8, #EFE2CD);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+      flex: 1;
+    }
+
+    .artisan-frame {
+      width: 100%;
+      max-width: 245px;
+      padding: 10px;
+      background: #FFFDF8;
+      border: 1.5px solid var(--gold);
+      box-shadow:
+        inset 0 0 0 3px var(--cream-mat),
+        inset 0 0 0 4px rgba(200, 155, 60, 0.45),
+        0 10px 24px rgba(58, 39, 32, 0.16);
+      border-radius: 6px;
+    }
+
+    .artisan-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center 18%;
+      border-radius: 3px;
+    }
+
+    .artisan-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(58, 39, 32, 0.78);
+      color: #F8E6BD;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .memory-caption {
+      padding: 14px 16px 16px;
+      flex-shrink: 0;
+    }
+
+    .memory-title {
+      font-weight: 700;
+      font-size: 0.92em;
+      color: var(--brown);
+      margin: 0 0 4px;
+      line-height: 1.4;
+    }
+
+    .memory-desc {
+      margin: 0;
+      font-size: 0.80em;
+      color: var(--brown-soft);
+      line-height: 1.5;
+    }
+
+    .gallery-hint {
+      text-align: center;
+      margin: 18px 0 0;
+      font-size: 0.84em;
+      color: var(--brown-soft);
+    }
+
+    /* TRANG LOC 5: Letter & Gratitude */
+    .letter-paper {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 38px;
+      border-radius: 24px;
+      background:
+        linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(251, 242, 227, 0.96));
+      border: 1.5px solid var(--gold);
+      box-shadow:
+        0 18px 46px rgba(58, 39, 32, 0.10),
+        inset 0 0 0 8px rgba(250, 241, 226, 0.7),
+        inset 0 0 0 9px rgba(200, 155, 60, 0.30);
+    }
+
+    .letter-salutation {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.38em;
+      color: var(--gold-deep);
+      margin: 0 0 18px;
+      font-weight: 700;
+    }
+
+    .letter-paper p {
+      margin: 0 0 16px;
+      color: var(--brown);
+      font-size: 0.98em;
+      line-height: 1.82;
+    }
+
+    .wishes-list {
+      margin: 20px 0 24px;
+      padding: 18px 22px;
+      border-radius: var(--radius-sm);
+      background: rgba(245, 225, 219, 0.45);
+      border: 1px solid rgba(201, 138, 126, 0.35);
+      list-style: none;
+    }
+
+    .wishes-list li {
+      position: relative;
+      padding-left: 30px;
+      margin-bottom: 10px;
+      font-size: 0.96em;
+      color: var(--brown);
+    }
+
+    .wishes-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .wishes-list li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+
+    .letter-signature {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px dashed rgba(200, 155, 60, 0.45);
+      text-align: right;
+    }
+
+    .sig-label {
+      margin: 0 0 4px;
+      font-size: 0.88em;
+      color: var(--brown-soft);
+      font-style: italic;
+    }
+
+    .sig-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.5em;
+      font-weight: 700;
+      color: var(--brown);
+      margin: 0;
+    }
+
+    .sig-phone {
+      margin: 4px 0 0;
+      font-weight: 700;
+      color: var(--gold-deep);
+      font-size: 0.96em;
+    }
+
+    /* TRANG LOC 6: Connect Facebook & Contact */
+    .connect-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .connect-card {
+      padding: 30px 26px;
+      border-radius: var(--radius-md);
+      background: var(--cream-card);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .connect-card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.38em;
+      margin: 0 0 10px;
+      color: var(--brown);
+    }
+
+    .connect-card p {
+      margin: 0 0 22px;
+      color: var(--brown-mid);
+      font-size: 0.92em;
+    }
+
+    .btn-primary-fb {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96em;
+      color: #FFFBF4;
+      background: linear-gradient(135deg, #1877F2 0%, #0F5DC2 100%);
+      box-shadow: 0 12px 26px rgba(24, 119, 242, 0.28);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-primary-fb:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(24, 119, 242, 0.36);
+    }
+
+    .contact-phone-big {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.55em;
+      font-weight: 700;
+      color: var(--gold-deep);
+      margin: 4px 0 18px;
+    }
+
+    .contact-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .btn-contact {
+      appearance: none;
+      border: 1px solid var(--border-gold);
+      background: linear-gradient(135deg, #FFFBF2, #F6E6DE);
+      color: var(--brown);
+      padding: 11px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      font-size: 0.86em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-contact:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, var(--gold-light), #E9CFA0);
+    }
+
+    .btn-contact.is-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: #FFFBF4;
+      border-color: var(--gold-deep);
+    }
+
+    .replay-wrap {
+      text-align: center;
+      margin-top: 26px;
+    }
+
+    .btn-replay {
+      appearance: none;
+      border: 1.5px solid var(--gold);
+      background: transparent;
+      color: var(--brown);
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      font-size: 0.90em;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn-replay:hover {
+      background: var(--gold-light);
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 24px 16px 12px;
+      color: var(--brown-soft);
+      font-size: 0.84em;
+    }
+
+    /* Photo Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 950;
+      background: rgba(34, 22, 18, 0.90);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(92vw, 860px);
+      max-height: 90vh;
+      background: #FFFBF4;
+      border-radius: 22px;
+      padding: 14px;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 70vh;
+      width: auto;
+      height: auto;
+      border-radius: 14px;
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      text-align: center;
+      padding: 12px 10px 4px;
+      color: var(--brown);
+      font-size: 0.92em;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid var(--cream-bg);
+      background: var(--brown);
+      color: var(--cream-bg);
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 980;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--brown);
+      color: #FFFBF4;
+      font-size: 0.88em;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.28s ease;
+    }
+
+    .toast.is-show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 900px) {
+      .energy-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        font-size: calc(17px * var(--font-scale));
+      }
+
+      .utility-bar {
+        top: 8px;
+        width: calc(100% - 16px);
+        padding: 6px 10px;
+      }
+
+      .brand-mini span.brand-text {
+        display: none;
+      }
+
+      .brand-mini::after {
+        content: '6 Trang Lộc';
+        font-size: 13px;
+      }
+
+      .tool-btn {
+        min-width: 30px;
+        height: 30px;
+        padding: 0 7px;
+        font-size: 13px;
+      }
+
+      .font-scale-label {
+        font-size: 11px;
+        min-width: 34px;
+      }
+
+      .music-btn {
+        height: 32px;
+        padding: 0 10px;
+        font-size: 12.5px;
+      }
+
+      .page-shell {
+        width: calc(100% - 18px);
+        padding-top: 68px;
+      }
+
+      .welcome-card {
+        padding: 28px 18px 26px;
+        border-radius: 26px;
+      }
+
+      .welcome-portrait-wrap {
+        width: 132px;
+        height: 132px;
+      }
+
+      .btn-open-gift {
+        padding: 14px 24px;
+        width: 100%;
+      }
+
+      .loc-section {
+        padding: 24px 16px;
+        margin-bottom: 24px;
+        border-radius: 22px;
+      }
+
+      .loc-hero {
+        padding: 0;
+      }
+
+      .hero-cover-banner {
+        height: 255px;
+      }
+
+      .hero-body {
+        padding: 18px 16px 28px;
+        margin-top: 0;
+      }
+
+      .hero-arch-frame {
+        width: 158px;
+        height: 158px;
+        margin-top: -8px;
+      }
+
+      .btn-primary-fb {
+        padding: 14px 20px;
+        font-size: 0.88em;
+        white-space: nowrap;
+        width: 100%;
+      }
+
+      .facts-grid,
+      .posts-showcase,
+      .connect-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .fact-card.span-2 {
+        grid-column: span 1;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .artisan-stage {
+        min-height: 260px;
+        padding: 18px 14px;
+      }
+
+      .artisan-frame {
+        max-width: 260px;
+      }
+
+      .letter-paper {
+        padding: 26px 18px;
+      }
+
+      .lightbox-close {
+        top: 8px;
+        right: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="overlay-open">
+  <canvas id="goldDust" aria-hidden="true"></canvas>
+
+  <!-- Audio Engine: Mary's Boy Child (Boney M.) -->
+  <audio id="bgMusic" src="assets/audio/marys-boy-child.mp3" preload="auto" loop playsinline></audio>
+
+  <!-- Fixed Utility Toolbar -->
+  <header class="utility-bar" aria-label="Thanh công cụ cỡ chữ và nhạc nền">
+    <div class="brand-mini">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-text">6 Trang Lộc • Ms Oanh</span>
+    </div>
+    <div class="toolbar-actions">
+      <div class="tool-group" role="group" aria-label="Điều chỉnh cỡ chữ">
+        <button id="fontDec" class="tool-btn" type="button" title="Thu nhỏ cỡ chữ" aria-label="Thu nhỏ cỡ chữ">A-</button>
+        <span id="fontLabel" class="font-scale-label">100%</span>
+        <button id="fontInc" class="tool-btn" type="button" title="Phóng to cỡ chữ" aria-label="Phóng to cỡ chữ">A+</button>
+      </div>
+      <button id="musicToggle" class="tool-btn music-btn" type="button" title="Bật hoặc tắt nhạc nền Mary's Boy Child" aria-label="Bật hoặc tắt nhạc nền">
+        <span class="music-eq" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span id="musicText">Nhạc</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Light Bloom Effect -->
+  <div id="lightBurst" class="light-burst" aria-hidden="true"></div>
+
+  <!-- Welcome Overlay -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="welcome-badge">✦ Món Quà Tri Ân • 6 Trang Lộc Đại Cát ✦</div>
+      <div class="welcome-portrait-wrap">
+        <div class="welcome-portrait-inner">
+          <img class="welcome-portrait" src="assets/images/avatar.jpg" alt="Chân dung rạng rỡ của Ms Oanh (Oanh Nguyen)" />
+        </div>
+      </div>
+      <h1 id="welcomeTitle" class="welcome-title">Món quà gửi tặng đến Ms Oanh - Chúc Em thành công</h1>
+      <p class="welcome-sub">
+        Một không gian lưu giữ những khoảnh khắc ấm áp dành riêng cho <strong>Oanh Nguyen</strong>,
+        cùng giai điệu tiếng Anh ấm áp <em>“Mary’s Boy Child”</em>.
+      </p>
+      <button id="openGiftBtn" class="btn-open-gift" type="button">
+        <span aria-hidden="true">🎁</span>
+        <span>Chạm Để Mở Món Quà</span>
+      </button>
+      <p class="welcome-note">Gửi tặng từ <strong>Ngân Đỗ</strong> • 0902.65.2225</p>
+    </div>
+  </div>
+
+  <!-- Main Content: 6 Trang Loc -->
+  <main class="page-shell">
+    <!-- Quick Navigation for 6 Trang Loc -->
+    <nav class="loc-nav-wrap" aria-label="Điều hướng 6 Trang Lộc">
+      <a class="loc-pill is-active" href="#loc-1" data-nav="1">Lộc 1 • Chào Đón</a>
+      <a class="loc-pill" href="#loc-2" data-nav="2">Lộc 2 • Dấu Ấn</a>
+      <a class="loc-pill" href="#loc-3" data-nav="3">Lộc 3 • Năng Lượng</a>
+      <a class="loc-pill" href="#loc-4" data-nav="4">Lộc 4 • Khoảnh Khắc</a>
+      <a class="loc-pill" href="#loc-5" data-nav="5">Lộc 5 • Lời Chúc</a>
+      <a class="loc-pill" href="#loc-6" data-nav="6">Lộc 6 • Kết Nối</a>
+    </nav>
+
+    <!-- TRANG LỘC 1 -->
+    <section id="loc-1" class="loc-section loc-hero" data-loc-page="1">
+      <div class="hero-cover-banner">
+        <img class="hero-cover-img" src="assets/images/cover.jpg" alt="Khoảnh khắc gia đình rạng rỡ của Ms Oanh tại Quảng trường Lâm Viên Đà Lạt" />
+      </div>
+      <div class="hero-body">
+        <div class="hero-arch-frame tilt-target">
+          <div class="hero-avatar-inner">
+            <img class="hero-avatar" src="assets/images/avatar.jpg" alt="Chân dung Ms Oanh bên gấu bông và bó hoa hồng tại Ở Trốn cafe" />
+          </div>
+        </div>
+        <div class="hero-name-tag">✦ Trang Lộc 1 / 6 • Dành tặng Ms Oanh (Oanh Nguyen) ✦</div>
+        <h2 class="hero-main-title">Món quà gửi tặng đến Ms Oanh - Chúc Em thành công</h2>
+        <p class="hero-greeting">
+          Chào <strong>Ms Oanh</strong> thân mến! Món quà nhỏ này được chăm chút với tất cả sự trân trọng,
+          mong lưu giữ những nét đẹp đời thường, nụ cười rạng rỡ và niềm vui sum vầy mà em luôn mang đến cho gia đình và những người xung quanh.
+        </p>
+        <div class="hero-quote-box">
+          <p class="hero-quote-text">“Không quan trọng là hạnh phúc sẽ kéo dài trong bao lâu mà là nó đã từng hiện diện.”</p>
+          <p class="hero-quote-meta hero-quote-src">— Câu nói yêu thích của Oanh Nguyen trên Facebook —</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 2 -->
+    <section id="loc-2" class="loc-section" data-loc-page="2">
+      <div class="loc-header">
+        <div class="loc-kicker">✦ Trang Lộc 2 / 6 • Đại Cát Đại Lợi ✦</div>
+        <h2 class="loc-title">Dấu Ấn &amp; Hành Trình Đáng Tự Hào</h2>
+        <p class="loc-subtitle">
+          Những dấu mốc chân thực từ trang cá nhân của <strong>Oanh Nguyen</strong> — giản dị, vững vàng và đầy ấm áp.
+        </p>
+        <div class="gold-divider"></div>
+      </div>
+      <div class="facts-grid">
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">💼</div>
+          <div>
+            <p class="fact-label">Công Việc &amp; Nỗ Lực</p>
+            <p class="fact-value">Làm việc tại Long An</p>
+            <p class="fact-note">Mỗi ngày bền bỉ cống hiến, giữ tinh thần lạc quan và cân bằng giữa công việc cùng tổ ấm thân thương.</p>
+          </div>
+        </article>
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">🌿</div>
+          <div>
+            <p class="fact-label">Quê Hương &amp; Nơi Sinh Sống</p>
+            <p class="fact-value">Faifo, Quảng Nam • TP. Hồ Chí Minh</p>
+            <p class="fact-note">Mang nét chân thành mộc mạc của người con xứ Quảng, hiện xây dựng cuộc sống ấm êm tại Thành phố Hồ Chí Minh.</p>
+          </div>
+        </article>
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">🎓</div>
+          <div>
+            <p class="fact-label">Hành Trình Học Tập</p>
+            <p class="fact-value">Saigon Technology University</p>
+            <p class="fact-note">Từng học tại Hồng Bàng International University và trường THPT Hùng Vương — hành trang tri thức đáng quý.</p>
+          </div>
+        </article>
+        <article class="fact-card">
+          <div class="fact-icon" aria-hidden="true">💍</div>
+          <div>
+            <p class="fact-label">Tổ Ấm Yêu Thương</p>
+            <p class="fact-value">Đã kết hôn với Thành Đạt Nguyễn</p>
+            <p class="fact-note">Gắn kết bền chặt từ ngày 17 tháng 4, 2016 — hậu phương vững chắc rộn ràng tiếng cười con trẻ.</p>
+          </div>
+        </article>
+        <article class="fact-card span-2">
+          <div class="fact-icon" aria-hidden="true">✨</div>
+          <div>
+            <p class="fact-label">Góc Kết Nối Đời Thường</p>
+            <p class="fact-value">Trang cá nhân · Blog cá nhân — 1K người theo dõi • 288 đang theo dõi</p>
+            <p class="fact-note">Nơi Ms Oanh lưu giữ thật tự nhiên những kỷ niệm ngọt ngào cùng gia đình, các con và bạn bè thân thiết.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 3 -->
+    <section id="loc-3" class="loc-section" data-loc-page="3">
+      <div class="loc-header">
+        <div class="loc-kicker">✦ Trang Lộc 3 / 6 • Lan Tỏa Yêu Thương ✦</div>
+        <h2 class="loc-title">Đam Mê, Sở Thích &amp; Nguồn Năng Lượng</h2>
+        <p class="loc-subtitle">
+          Năng lượng tích cực nhất của <strong>Ms Oanh</strong> tỏa ra từ chính những niềm vui bình dị bên gia đình nhỏ mỗi ngày.
+        </p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="energy-grid">
+        <article class="energy-card">
+          <div class="energy-emoji" aria-hidden="true">👨‍👩‍👧‍👦</div>
+          <h3 class="energy-title">Sum Vầy Gia Đình</h3>
+          <p class="energy-desc">Từng buổi sinh nhật nhỏ, từng mâm cơm ấm nóng nhà làm và những chuyến đi xa cùng cả nhà luôn là nguồn hạnh phúc lớn nhất của em.</p>
+        </article>
+        <article class="energy-card">
+          <div class="energy-emoji" aria-hidden="true">🎂</div>
+          <h3 class="energy-title">Đồng Hành Cùng Hai Con</h3>
+          <p class="energy-desc">Từng khoảnh khắc lớn khôn của công chúa nhỏ An Nhiên và anh hai Ken đều được mẹ Oanh nâng niu, ghi lại bằng tất cả yêu thương.</p>
+        </article>
+        <article class="energy-card">
+          <div class="energy-emoji" aria-hidden="true">🌺</div>
+          <h3 class="energy-title">Chân Thành Xứ Quảng</h3>
+          <p class="energy-desc">Vui vẻ, mộc mạc và gần gũi — chính nét duyên tự nhiên ấy giúp em luôn tạo cảm giác ấm áp cho mọi người xung quanh.</p>
+        </article>
+      </div>
+
+      <div class="posts-showcase">
+        <blockquote class="post-quote-card">
+          <p>“1 ngày sinh nhật - 3 lần thổi nến - n lần niềm vui! Chúc công chúa của mẹ tuổi mới xinh đẹp, ngoan ngoãn và luôn là ngọn lửa nhỏ ấm áp của gia đình mình nhé! LOVE YOU”</p>
+          <div class="post-quote-meta">Chia sẻ của Ms Oanh • Mừng sinh nhật bé An Nhiên</div>
+        </blockquote>
+        <blockquote class="post-quote-card">
+          <p>“Mới ngày nào còn ẵm bồng trên tay, nay cục vàng của ba mẹ đã trở thành 1 anh chàng đẹp zai, cao lớn!”</p>
+          <div class="post-quote-meta">Chia sẻ của Ms Oanh • Tự hào về anh hai Ken</div>
+        </blockquote>
+        <blockquote class="post-quote-card">
+          <p>“A2 Ken đẹp chaiiii. Sinh nhật dui dẻ nhá anh 2”</p>
+          <div class="post-quote-meta">Chia sẻ hóm hỉnh ấm áp từ dòng thời gian</div>
+        </blockquote>
+        <blockquote class="post-quote-card">
+          <p>“Người Con Xứ Quảng nhìu quá, đăng nhìu ngại.hjhj”</p>
+          <div class="post-quote-meta">Nét duyên mộc mạc, tự hào quê hương Quảng Nam</div>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 4 -->
+    <section id="loc-4" class="loc-section" data-loc-page="4">
+      <div class="loc-header">
+        <div class="loc-kicker">✦ Trang Lộc 4 / 6 • Lưu Giữ Kỷ Niệm ✦</div>
+        <h2 class="loc-title">Những Khoảnh Khắc Đáng Nhớ</h2>
+        <p class="loc-subtitle">
+          Toàn bộ ảnh gốc tải từ trang cá nhân của Ms Oanh, đã được khử mờ &amp; làm nét dịu tự nhiên.
+          Hai tấm ảnh có độ phân giải gốc nhỏ hơn chuẩn HD được đặt trong <strong>khung tranh nghệ thuật</strong> thanh lịch để giữ trọn độ sắc nét.
+        </p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 1. HD+ (1153x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-01.jpg" data-cap="Gia đình nhỏ 4 người rạng rỡ bên mâm cơm sum họp và chiếc bánh sinh nhật yêu thương.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-01.jpg" alt="Gia đình Ms Oanh bên mâm cơm và bánh sinh nhật" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Sum Vầy Bên Tổ Ấm</p>
+            <p class="memory-desc">Nụ cười trọn vẹn của cả nhà bên mâm cơm đầy ắp yêu thương.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 2. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-02.jpg" data-cap="Ms Oanh dịu dàng trong đầm hồng trước ngôi nhà thờ đá cổ kính trong chuyến đi chơi thật vui.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-02.jpg" alt="Ms Oanh trong đầm hồng trước nhà thờ đá cổ kính" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Dịu Dàng Chuyến Đi Xa</p>
+            <p class="memory-desc">Khoảnh khắc thảnh thơi trước ngôi nhà thờ đá cổ kính.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 3. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-03.jpg" data-cap="Bầu trời hoàng hôn vàng cam ấm áp trên bãi biển — bình yên và tràn đầy năng lượng mới.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-03.jpg" alt="Hoàng hôn vàng cam rực rỡ trên bãi biển" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Hoàng Hôn Bình Yên</p>
+            <p class="memory-desc">Sắc vàng ấm áp trên biển xanh lắng đọng năng lượng tích cực.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 4. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-04.jpg" data-cap="Hai anh em Ken và An Nhiên ghép hình trái tim dễ thương dưới ánh đèn vàng ấm áp.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-04.jpg" alt="Hai con Ken và An Nhiên tạo hình trái tim dưới ánh đèn vàng" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Trái Tim Dưới Ánh Đèn Vàng</p>
+            <p class="memory-desc">Niềm vui lớn nhất của mẹ là thấy hai anh em luôn gắn bó.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 5. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-05.jpg" data-cap="Khoảnh khắc hồn nhiên, đáng yêu của các bé bên tủ bánh ngọt Katinat.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-05.jpg" alt="Hai bé gái tươi cười rạng rỡ tại Katinat" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Ngọt Ngào Tuổi Thơ</p>
+            <p class="memory-desc">Nụ cười trong veo thắp sáng cả buổi dạo chơi cuối tuần.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 6. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-06.jpg" data-cap="Công chúa nhỏ An Nhiên rạng rỡ bên chiếc bánh sinh nhật cầu vồng ở lớp học.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-06.jpg" alt="Sinh nhật bé An Nhiên tại trường mầm non" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Sinh Nhật Tuổi Mới</p>
+            <p class="memory-desc">Ngọn lửa nhỏ ấm áp của gia đình bước sang tuổi mới thật vui.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 7. BELOW_HD (orig 960x1280) -> Artisan Matted Frame -->
+        <figure class="memory-card is-artisan tilt-target" data-full="assets/images/moment-07.jpg" data-cap="Khung tranh kỷ niệm: Ông bà rạng rỡ bên các cháu trong ngày sinh nhật đầm ấm tình thân.">
+          <div class="artisan-stage" style="position: relative;">
+            <span class="artisan-tag">Khung Tranh Kỷ Niệm</span>
+            <div class="artisan-frame">
+              <img src="assets/images/moment-07.jpg" alt="Ông bà và các cháu quây quần ngày sinh nhật" />
+            </div>
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Tình Thân Sum Họp</p>
+            <p class="memory-desc">Khoảnh khắc ấm áp bên ông bà trong ngày sinh nhật rộn ràng.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 8. BELOW_HD (orig 960x1280) -> Artisan Matted Frame -->
+        <figure class="memory-card is-artisan tilt-target" data-full="assets/images/moment-08.jpg" data-cap="Khung tranh kỷ niệm: Bữa tiệc lẩu gia đình ấm cúng cùng hai chiếc bánh sinh nhật lung linh ánh nến.">
+          <div class="artisan-stage" style="position: relative;">
+            <span class="artisan-tag">Khung Tranh Kỷ Niệm</span>
+            <div class="artisan-frame">
+              <img src="assets/images/moment-08.jpg" alt="Hai bé cùng người thân bên nồi lẩu và hai bánh sinh nhật lung linh nến" />
+            </div>
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Ánh Nến Đoàn Viên</p>
+            <p class="memory-desc">Hai chiếc bánh sinh nhật tỏa sáng giữa bữa cơm gia đình.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 9. HD+ (1536x2048) -->
+        <figure class="memory-card tilt-target" data-full="assets/images/moment-09.jpg" data-cap="Mâm cơm sum họp nóng hổi đậm đà hương vị nhà làm, trọn vẹn yêu thương.">
+          <div class="memory-img-wrap">
+            <img src="assets/images/moment-09.jpg" alt="Mâm cơm lẩu và món ngon gia đình sum họp" />
+          </div>
+          <figcaption class="memory-caption">
+            <p class="memory-title">Hương Vị Cơm Nhà</p>
+            <p class="memory-desc">Giản dị mà đong đầy yêu thương trong từng bữa ăn sum vầy.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="gallery-hint">💡 Nhấn vào bất kỳ bức ảnh nào để phóng to ngắm trọn từng nét kỷ niệm.</p>
+    </section>
+
+    <!-- TRANG LỘC 5 -->
+    <section id="loc-5" class="loc-section" data-loc-page="5">
+      <div class="loc-header">
+        <div class="loc-kicker">✦ Trang Lộc 5 / 6 • Tri Ân Chân Thành ✦</div>
+        <h2 class="loc-title">Lời Chúc Thành Công &amp; Bình An</h2>
+        <p class="loc-subtitle">Những dòng tâm tình ấm áp gửi riêng đến <strong>Ms Oanh</strong>.</p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <article class="letter-paper">
+        <p class="letter-salutation">Thương gửi Ms Oanh,</p>
+        <p>
+          Nhìn lại những khoảnh khắc đời thường tràn ngập ánh sáng và tiếng cười của em,
+          thật sự cảm nhận được nguồn năng lượng dịu dàng nhưng vô cùng vững vàng.
+          Mỗi bức ảnh bên gia đình nhỏ, mỗi lời nhắn nhủ dễ thương em dành cho các con hay quê hương xứ Quảng
+          đều toát lên một trái tim ấm áp và chân thành.
+        </p>
+        <p>
+          Nhân món quà nhỏ gửi tặng này, chị xin chúc <strong>em</strong> những điều tốt đẹp và trọn vẹn nhất trên chặng đường phía trước:
+        </p>
+        <ul class="wishes-list">
+          <li>Luôn <strong>dồi dào sức khỏe</strong>, tâm an trí sáng và giữ mãi nụ cười rạng rỡ mỗi ngày.</li>
+          <li>Luôn <strong>vững vàng, tự tin</strong> và gặt hái thật nhiều <strong>thành công rực rỡ</strong> trong công việc cũng như mọi dự định đã chọn.</li>
+          <li>Tổ ấm nhỏ luôn <strong>bình an, đong đầy tiếng cười</strong> — để mỗi khoảnh khắc hạnh phúc không chỉ hiện diện mà còn ở lại thật lâu bên em và gia đình.</li>
+          <li>Mỗi ngày trôi qua đều là một ngày nhẹ nhàng, thuận lợi, gặp gỡ nhiều quý nhân và tràn ngập niềm vui.</li>
+        </ul>
+        <p>
+          Cảm ơn Ms Oanh đã luôn mang đến những cảm xúc tích cực và dễ thương đến vậy.
+          Chúc em bước tới tương lai thật rực rỡ, thành công nối tiếp thành công!
+        </p>
+        <div class="letter-signature">
+          <p class="sig-label">Thân mến và trân trọng,</p>
+          <p class="sig-name">Ngân Đỗ</p>
+          <p class="sig-phone">Điện thoại / Zalo: 0902.65.2225</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- TRANG LỘC 6 -->
+    <section id="loc-6" class="loc-section" data-loc-page="6">
+      <div class="loc-header">
+        <div class="loc-kicker">✦ Trang Lộc 6 / 6 • Gắn Kết Bền Lâu ✦</div>
+        <h2 class="loc-title">Kết Nối Facebook &amp; Lời Hẹn</h2>
+        <p class="loc-subtitle">Giữ mãi kết nối thân tình và lưu lại thông tin liên hệ bất cứ lúc nào em cần.</p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="connect-grid">
+        <div class="connect-card">
+          <div class="fact-icon" style="margin-bottom: 14px;" aria-hidden="true">📘</div>
+          <h3>Trang Facebook Chính Chủ</h3>
+          <p>Ghé thăm dòng thời gian của <strong>Oanh Nguyen</strong> để tiếp tục dõi theo những khoảnh khắc rạng rỡ và niềm vui mỗi ngày.</p>
+          <a class="btn-primary-fb" href="https://www.facebook.com/oanhnguyen293" target="_blank" rel="noopener noreferrer">
+            <span>Kết Nối Facebook Chính Chủ</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="connect-card">
+          <div class="fact-icon" style="margin-bottom: 14px;" aria-hidden="true">💌</div>
+          <h3>Người Gửi &amp; Liên Hệ</h3>
+          <p style="margin-bottom: 4px;"><strong>Ngân Đỗ</strong> — Luôn sẵn sàng kết nối và đồng hành cùng em.</p>
+          <div class="contact-phone-big">0902.65.2225</div>
+          <div class="contact-btn-row">
+            <a class="btn-contact is-gold" href="tel:0902652225">📞 Gọi Ngay</a>
+            <a class="btn-contact" href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer">💬 Nhắn Zalo</a>
+            <button id="copyPhoneBtn" class="btn-contact" type="button">📋 Sao Chép Số</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="replay-wrap">
+        <button id="replayBtn" class="btn-replay" type="button">↺ Xem Lại Món Quà Từ Đầu</button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p style="margin: 0 0 6px;">✦ <strong>6 Trang Lộc Đại Cát</strong> — Món quà gửi tặng đến Ms Oanh - Chúc Em thành công ✦</p>
+      <p style="margin: 0;">Thiết kế từ <strong>Ngân Đỗ (0902.65.2225)</strong> • Nhạc nền: <em>Mary’s Boy Child</em> (Boney M.)</p>
+    </footer>
+  </main>
+
+  <!-- Photo Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <div class="lightbox-inner">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">&times;</button>
+      <img id="lightboxImg" class="lightbox-img" src="assets/images/avatar.jpg" alt="" />
+      <p id="lightboxCap" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const audio = document.getElementById('bgMusic');
+      const overlay = document.getElementById('welcomeOverlay');
+      const openBtn = document.getElementById('openGiftBtn');
+      const lightBurst = document.getElementById('lightBurst');
+      const musicToggle = document.getElementById('musicToggle');
+      const musicText = document.getElementById('musicText');
+      const fontDec = document.getElementById('fontDec');
+      const fontInc = document.getElementById('fontInc');
+      const fontLabel = document.getElementById('fontLabel');
+      const toast = document.getElementById('toast');
+
+      let toastTimer = null;
+      let fadeTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('is-show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-show'), 2400);
+      }
+
+      // Font Scale (persisted in localStorage)
+      const SCALE_KEY = 'ms_oanh_font_scale';
+      let currentScale = parseFloat(localStorage.getItem(SCALE_KEY) || '1');
+      if (isNaN(currentScale) || currentScale < 0.85 || currentScale > 1.40) currentScale = 1;
+
+      function applyScale(val) {
+        currentScale = Math.round(Math.min(1.40, Math.max(0.85, val)) * 100) / 100;
+        document.documentElement.style.setProperty('--font-scale', currentScale);
+        fontLabel.textContent = Math.round(currentScale * 100) + '%';
+        try { localStorage.setItem(SCALE_KEY, String(currentScale)); } catch (e) {}
+      }
+      applyScale(currentScale);
+
+      fontInc.addEventListener('click', () => {
+        applyScale(currentScale + 0.1);
+        showToast('Cỡ chữ: ' + Math.round(currentScale * 100) + '%');
+      });
+
+      fontDec.addEventListener('click', () => {
+        applyScale(currentScale - 0.1);
+        showToast('Cỡ chữ: ' + Math.round(currentScale * 100) + '%');
+      });
+
+      // Audio control with smooth fade-in
+      function updateMusicUI(isPlaying) {
+        musicToggle.classList.toggle('is-playing', isPlaying);
+        musicText.textContent = isPlaying ? 'Đang phát' : 'Bật nhạc';
+      }
+
+      function fadeInAudio(targetVol = 0.55, durationMs = 1800) {
+        clearInterval(fadeTimer);
+        audio.volume = 0.06;
+        const steps = 18;
+        const stepTime = durationMs / steps;
+        const inc = (targetVol - 0.06) / steps;
+        let count = 0;
+        fadeTimer = setInterval(() => {
+          count++;
+          audio.volume = Math.min(targetVol, audio.volume + inc);
+          if (count >= steps || audio.paused) {
+            clearInterval(fadeTimer);
+          }
+        }, stepTime);
+      }
+
+      function startMusic() {
+        audio.volume = 0.08;
+        const playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise.then(() => {
+            updateMusicUI(true);
+            fadeInAudio(0.55, 1800);
+          }).catch(() => {
+            updateMusicUI(false);
+          });
+        } else {
+          updateMusicUI(!audio.paused);
+        }
+      }
+
+      audio.addEventListener('play', () => updateMusicUI(true));
+      audio.addEventListener('pause', () => updateMusicUI(false));
+
+      musicToggle.addEventListener('click', () => {
+        if (audio.paused) {
+          startMusic();
+        } else {
+          clearInterval(fadeTimer);
+          audio.pause();
+          updateMusicUI(false);
+        }
+      });
+
+      // Open Gift Overlay
+      openBtn.addEventListener('click', () => {
+        // Trigger audio synchronously inside user gesture
+        startMusic();
+        lightBurst.classList.add('is-active');
+        setTimeout(() => {
+          overlay.classList.add('is-hidden');
+          document.body.classList.remove('overlay-open');
+          setTimeout(() => lightBurst.classList.remove('is-active'), 650);
+        }, 120);
+      });
+
+      // Copy Phone Number
+      const copyBtn = document.getElementById('copyPhoneBtn');
+      copyBtn.addEventListener('click', () => {
+        const phone = '0902652225';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(phone).then(() => {
+            showToast('Đã sao chép số 0902.65.2225!');
+          }).catch(() => showToast('Số liên hệ: 0902.65.2225'));
+        } else {
+          showToast('Số liên hệ: 0902.65.2225');
+        }
+      });
+
+      // Replay Button
+      document.getElementById('replayBtn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Lightbox for Gallery
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      const lbCap = document.getElementById('lightboxCap');
+      const lbClose = document.getElementById('lightboxClose');
+
+      function closeLightbox() {
+        lightbox.classList.remove('is-open');
+      }
+
+      document.querySelectorAll('.memory-card').forEach(card => {
+        card.addEventListener('click', () => {
+          lbImg.src = card.dataset.full;
+          lbImg.alt = card.dataset.cap || '';
+          lbCap.textContent = card.dataset.cap || '';
+          lightbox.classList.add('is-open');
+        });
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+      });
+
+      // Active navigation pill on scroll
+      const navPills = document.querySelectorAll('.loc-pill');
+      const locSections = document.querySelectorAll('[data-loc-page]');
+      if ('IntersectionObserver' in window) {
+        const navObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const num = entry.target.getAttribute('data-loc-page');
+              navPills.forEach(pill => {
+                pill.classList.toggle('is-active', pill.getAttribute('data-nav') === num);
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -50% 0px', threshold: 0.05 });
+
+        locSections.forEach(sec => navObs.observe(sec));
+      }
+
+      // Subtle 3D tilt on desktop pointer-fine devices
+      if (window.matchMedia && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.tilt-target').forEach(el => {
+          el.addEventListener('mousemove', (e) => {
+            const rect = el.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width - 0.5;
+            const py = (e.clientY - rect.top) / rect.height - 0.5;
+            el.style.transform = `perspective(900px) rotateY(${px * 5}deg) rotateX(${-py * 4}deg) translateY(-3px)`;
+          });
+          el.addEventListener('mouseleave', () => {
+            el.style.transform = '';
+          });
+        });
+      }
+
+      // Subtle 4D floating gold light dust (~26 particles)
+      const canvas = document.getElementById('goldDust');
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (canvas && canvas.getContext && !prefersReduced) {
+        const ctx = canvas.getContext('2d');
+        let w = 0, h = 0;
+        const particles = [];
+
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        for (let i = 0; i < 26; i++) {
+          particles.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 2.4 + 1.0,
+            vx: (Math.random() - 0.5) * 0.25,
+            vy: -(Math.random() * 0.35 + 0.12),
+            alpha: Math.random() * 0.45 + 0.18,
+            phase: Math.random() * Math.PI * 2
+          });
+        }
+
+        function tick() {
+          ctx.clearRect(0, 0, w, h);
+          for (const p of particles) {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.phase += 0.015;
+            if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+            if (p.x < -10) p.x = w + 10;
+            if (p.x > w + 10) p.x = -10;
+            const a = p.alpha * (0.65 + 0.35 * Math.sin(p.phase));
+            const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2.8);
+            g.addColorStop(0, `rgba(230, 194, 111, ${a.toFixed(3)})`);
+            g.addColorStop(0.6, `rgba(201, 138, 126, ${(a * 0.35).toFixed(3)})`);
+            g.addColorStop(1, 'rgba(230, 194, 111, 0)');
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r * 2.8, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+    })();
+  </script>
+</body>
+</html>
